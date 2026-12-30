@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+     <div class="container">
+    <h1>Тренажёр скорости печати</h1>
+
+   
+    <div id="word-display" class="word-box">Нажмите «Начать»</div>
+
+   
+    <p id="message" class="error-message"></p>
+
+
+    <div class="input-group">
+      <input type="text" id="word-input" placeholder="Введите слово..." disabled autocomplete="off">
+      <button id="check-btn" disabled>Проверить</button>
+    </div>
+
+    <div class="stats">
+      <p>Время: <span id="timer">0.0</span> сек.</p>
+      <p>Правильно: <span id="correct-count">0</span> / 5</p>
+      <p>Ошибки: <span id="error-count">0</span></p>
+    </div>
+
+   
+    <div id="result-box" class="result-box hidden"></div>
+
+   
+    <div class="controls">
+      <button id="start-btn">Начать</button>
+      <button id="restart-btn" class="hidden">Начать заново</button>
+    </div>
+  </div>
+
+    <script src="./main.js"></script>
+</body>
+</html>
